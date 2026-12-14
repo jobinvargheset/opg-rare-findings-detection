@@ -1,5 +1,7 @@
 # Detecting rare findings on photographed panoramic radiographs
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25212718.svg)](https://doi.org/10.5281/zenodo.25212718)
+
 Code, study plans, saved model outputs and statistics for the article
 
 > Varghese, J. *Repeat-factor sampling and copy-paste augmentation for detecting rare findings on photographed panoramic radiographs: a cross-validated evaluation.* Unpublished manuscript.

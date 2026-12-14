@@ -4,6 +4,7 @@ title: "Code for: Repeat-factor sampling and copy-paste augmentation for detecti
 type: software
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25212718"
 authors:
   - family-names: "Varghese"
     given-names: "Jobin"
