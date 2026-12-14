@@ -1,0 +1,3 @@
+00:19:01 [0.00h] data folder: /kaggle/input/datasets/nirmalgaud/dental-opg-x-ray-dataset-updated/Dental OPG XRAY Dataset/Dental OPG (Object Detection)/Original Dataset
+00:20:43 [0.03h] images: 231 | instances per class: {'BDC-BDR': 194, 'Caries': 37, 'Fractured Teeth': 196, 'Healthy Teeth': 14, 'Impacted teeth': 97, 'Infection': 651} | rare: ['Healthy Teeth', 'Caries']
+00:20:54 [0.03h] prepared: 45 jobs (0 already done)

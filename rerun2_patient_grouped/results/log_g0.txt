@@ -1,0 +1,48 @@
+21:02:43 [0.02h] worker 0/2 on device 0: 23 jobs
+21:02:43 [0.02h] A2_r0_f0: yolo26s.pt mode=none train=153+0 rfs+0 cp, epochs=100, patience=20
+21:07:14 [0.09h] A2_r0_f0: mAP50 0.289 rare 0.005 D-ECE 0.061->0.066 (4.5 min)
+21:07:14 [0.09h] A2_r0_f1: yolo26s.pt mode=none train=154+0 rfs+0 cp, epochs=100, patience=20
+21:10:28 [0.15h] A2_r0_f1: mAP50 0.336 rare 0.005 D-ECE 0.023->0.020 (3.2 min)
+21:10:28 [0.15h] A2_r0_f2: yolo26s.pt mode=none train=156+0 rfs+0 cp, epochs=100, patience=20
+21:14:28 [0.21h] A2_r0_f2: mAP50 0.276 rare 0.056 D-ECE 0.086->0.084 (4.0 min)
+21:14:28 [0.21h] A2_r0_f3: yolo26s.pt mode=none train=157+0 rfs+0 cp, epochs=100, patience=20
+21:17:41 [0.27h] A2_r0_f3: mAP50 0.323 rare 0.046 D-ECE 0.058->0.065 (3.2 min)
+21:17:41 [0.27h] A2_r0_f4: yolo26s.pt mode=none train=160+0 rfs+0 cp, epochs=100, patience=20
+21:20:20 [0.31h] A2_r0_f4: mAP50 0.278 rare 0.012 D-ECE 0.048->0.037 (2.7 min)
+21:20:20 [0.31h] A2_r1_f0: yolo26s.pt mode=none train=155+0 rfs+0 cp, epochs=100, patience=20
+21:23:49 [0.37h] A2_r1_f0: mAP50 0.269 rare 0.006 D-ECE 0.041->0.039 (3.5 min)
+21:23:49 [0.37h] A2_r1_f1: yolo26s.pt mode=none train=156+0 rfs+0 cp, epochs=100, patience=20
+21:27:16 [0.43h] A2_r1_f1: mAP50 0.287 rare 0.028 D-ECE 0.086->0.085 (3.5 min)
+21:27:16 [0.43h] A2_r1_f2: yolo26s.pt mode=none train=154+0 rfs+0 cp, epochs=100, patience=20
+21:30:40 [0.48h] A2_r1_f2: mAP50 0.320 rare 0.017 D-ECE 0.049->0.041 (3.4 min)
+21:30:40 [0.48h] A2_r1_f3: yolo26s.pt mode=none train=155+0 rfs+0 cp, epochs=100, patience=20
+21:34:50 [0.55h] A2_r1_f3: mAP50 0.308 rare 0.059 D-ECE 0.079->0.082 (4.2 min)
+21:34:51 [0.55h] A2_r1_f4: yolo26s.pt mode=none train=159+0 rfs+0 cp, epochs=100, patience=20
+21:37:49 [0.60h] A2_r1_f4: mAP50 0.318 rare 0.082 D-ECE 0.116->0.052 (3.0 min)
+21:37:49 [0.60h] A1_r0_f0: yolo26n.pt mode=none train=153+0 rfs+0 cp, epochs=100, patience=20
+21:41:32 [0.66h] A1_r0_f0: mAP50 0.308 rare 0.123 D-ECE 0.060->0.070 (3.7 min)
+21:41:32 [0.66h] A4_r0_f0: yolo11s.pt mode=none train=153+0 rfs+0 cp, epochs=100, patience=20
+21:44:41 [0.72h] A4_r0_f0: mAP50 0.284 rare 0.004 D-ECE 0.064->0.067 (3.2 min)
+21:44:45 [0.72h] A6_r0_f0: yolo26s.pt mode=cp train=153+0 rfs+149 cp, epochs=51, patience=10
+21:46:52 [0.75h] A6_r0_f0: mAP50 0.276 rare 0.011 D-ECE 0.061->0.033 (2.2 min)
+21:46:52 [0.75h] A3_r0_f1: yolov8s.pt mode=none train=154+0 rfs+0 cp, epochs=100, patience=20
+21:50:06 [0.81h] A3_r0_f1: mAP50 0.305 rare 0.009 D-ECE 0.071->0.070 (3.2 min)
+21:50:06 [0.81h] A5_r0_f1: yolo26s.pt mode=rfs train=154+49 rfs+0 cp, epochs=76, patience=15
+21:53:00 [0.86h] A5_r0_f1: mAP50 0.318 rare 0.005 D-ECE 0.032->0.033 (2.9 min)
+21:53:00 [0.86h] A1_r0_f2: yolo26n.pt mode=none train=156+0 rfs+0 cp, epochs=100, patience=20
+21:55:57 [0.90h] A1_r0_f2: mAP50 0.272 rare 0.081 D-ECE 0.069->0.078 (2.9 min)
+21:55:57 [0.90h] A4_r0_f2: yolo11s.pt mode=none train=156+0 rfs+0 cp, epochs=100, patience=20
+21:58:26 [0.95h] A4_r0_f2: mAP50 0.284 rare 0.010 D-ECE 0.025->0.025 (2.5 min)
+21:58:30 [0.95h] A6_r0_f2: yolo26s.pt mode=cp train=156+0 rfs+152 cp, epochs=51, patience=10
+22:00:15 [0.98h] A6_r0_f2: mAP50 0.231 rare 0.086 D-ECE 0.058->0.031 (1.8 min)
+22:00:16 [0.98h] A3_r0_f3: yolov8s.pt mode=none train=157+0 rfs+0 cp, epochs=100, patience=20
+22:02:40 [1.02h] A3_r0_f3: mAP50 0.310 rare 0.003 D-ECE 0.043->0.040 (2.4 min)
+22:02:40 [1.02h] A5_r0_f3: yolo26s.pt mode=rfs train=157+57 rfs+0 cp, epochs=73, patience=15
+22:05:47 [1.07h] A5_r0_f3: mAP50 0.345 rare 0.069 D-ECE 0.077->0.053 (3.1 min)
+22:05:47 [1.07h] A1_r0_f4: yolo26n.pt mode=none train=160+0 rfs+0 cp, epochs=100, patience=20
+22:10:41 [1.15h] A1_r0_f4: mAP50 0.313 rare 0.052 D-ECE 0.086->0.083 (4.9 min)
+22:10:41 [1.15h] A4_r0_f4: yolo11s.pt mode=none train=160+0 rfs+0 cp, epochs=100, patience=20
+22:13:51 [1.20h] A4_r0_f4: mAP50 0.285 rare 0.036 D-ECE 0.078->0.078 (3.2 min)
+22:13:56 [1.20h] A6_r0_f4: yolo26s.pt mode=cp train=160+0 rfs+154 cp, epochs=51, patience=10
+22:16:02 [1.24h] A6_r0_f4: mAP50 0.254 rare 0.018 D-ECE 0.089->0.074 (2.2 min)
+22:16:02 [1.24h] worker 0 finished

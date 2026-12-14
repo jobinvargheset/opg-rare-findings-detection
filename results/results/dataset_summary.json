@@ -1,0 +1,50 @@
+{
+ "source": "/kaggle/input/datasets/nirmalgaud/dental-opg-x-ray-dataset-updated/Dental OPG XRAY Dataset/Dental OPG (Object Detection)/Original Dataset",
+ "class_names": [
+  "BDC-BDR",
+  "Caries",
+  "Fractured Teeth",
+  "Healthy Teeth",
+  "Impacted teeth",
+  "Infection"
+ ],
+ "class_names_source": "notebook's alphabetical guess (unverified)",
+ "n_images": 231,
+ "n_unreadable_dropped": 0,
+ "n_images_without_boxes": 1,
+ "n_label_files_found": 231,
+ "instances_per_class": {
+  "BDC-BDR": 194,
+  "Caries": 37,
+  "Fractured Teeth": 196,
+  "Healthy Teeth": 14,
+  "Impacted teeth": 97,
+  "Infection": 651
+ },
+ "images_per_class": {
+  "BDC-BDR": 117,
+  "Caries": 23,
+  "Fractured Teeth": 86,
+  "Healthy Teeth": 13,
+  "Impacted teeth": 50,
+  "Infection": 221
+ },
+ "rare_classes": [
+  "Healthy Teeth",
+  "Caries"
+ ],
+ "rare_class_ids": [
+  3,
+  1
+ ],
+ "image_height_median": 589.0,
+ "image_width_median": 1176.0,
+ "box_rel_area_median_per_class": {
+  "BDC-BDR": 0.0148234761395,
+  "Caries": 0.01860035502,
+  "Fractured Teeth": 0.014317055274,
+  "Healthy Teeth": 0.013485795199500002,
+  "Impacted teeth": 0.009531396136,
+  "Infection": 0.01438526583
+ }
+}

@@ -1,0 +1,14 @@
+21:01:43 [0.00h] data folder: /kaggle/input/dental-opg-x-ray-dataset-updated/Dental OPG XRAY Dataset/Dental OPG (Object Detection)/Original Dataset
+21:02:30 [0.01h] images: 230 | instances per class: {'Caries': 194, 'Infection': 37, 'Impacted teeth': 196, 'Fractured Teeth': 14, 'BDC-BDR': 97, 'Healthy Teeth': 651} | rare: ['Fractured Teeth', 'Infection']
+21:02:34 [0.01h] fold r0 f0: images {'train': 153, 'val': 30, 'test': 47} boxes per class {'train': [138, 23, 138, 9, 53, 433], 'val': [24, 3, 24, 2, 8, 89], 'test': [32, 11, 34, 3, 36, 129]}
+21:02:34 [0.01h] fold r0 f1: images {'train': 154, 'val': 28, 'test': 48} boxes per class {'train': [128, 27, 131, 10, 80, 439], 'val': [22, 5, 34, 1, 7, 74], 'test': [44, 5, 31, 3, 10, 138]}
+21:02:34 [0.01h] fold r0 f2: images {'train': 156, 'val': 27, 'test': 47} boxes per class {'train': [131, 24, 126, 9, 67, 433], 'val': [23, 7, 21, 2, 6, 86], 'test': [40, 6, 49, 3, 24, 132]}
+21:02:34 [0.01h] fold r0 f3: images {'train': 157, 'val': 28, 'test': 45} boxes per class {'train': [134, 26, 126, 9, 79, 442], 'val': [24, 2, 19, 2, 8, 79], 'test': [36, 9, 51, 3, 10, 130]}
+21:02:34 [0.01h] fold r0 f4: images {'train': 160, 'val': 27, 'test': 43} boxes per class {'train': [129, 27, 133, 10, 69, 454], 'val': [23, 4, 32, 2, 11, 75], 'test': [42, 6, 31, 2, 17, 122]}
+21:02:34 [0.01h] fold r1 f0: images {'train': 155, 'val': 29, 'test': 46} boxes per class {'train': [126, 27, 149, 10, 66, 416], 'val': [25, 3, 20, 2, 13, 92], 'test': [43, 7, 27, 2, 18, 143]}
+21:02:34 [0.01h] fold r1 f1: images {'train': 156, 'val': 28, 'test': 46} boxes per class {'train': [142, 27, 136, 9, 61, 453], 'val': [16, 5, 34, 2, 15, 85], 'test': [36, 5, 26, 3, 21, 113]}
+21:02:34 [0.01h] fold r1 f2: images {'train': 154, 'val': 29, 'test': 47} boxes per class {'train': [126, 24, 129, 10, 74, 440], 'val': [25, 4, 32, 1, 9, 82], 'test': [43, 9, 35, 3, 14, 129]}
+21:02:34 [0.01h] fold r1 f3: images {'train': 155, 'val': 28, 'test': 47} boxes per class {'train': [127, 20, 127, 8, 75, 442], 'val': [27, 8, 18, 3, 6, 79], 'test': [40, 9, 51, 3, 16, 130]}
+21:02:34 [0.01h] fold r1 f4: images {'train': 159, 'val': 27, 'test': 44} boxes per class {'train': [127, 27, 121, 9, 51, 442], 'val': [35, 3, 18, 2, 18, 73], 'test': [32, 7, 57, 3, 28, 136]}
+21:02:34 [0.01h] fold check passed: no patient in more than one part; 213 patients, 230 radiographs
+21:02:38 [0.02h] prepared: 45 jobs (0 already done)

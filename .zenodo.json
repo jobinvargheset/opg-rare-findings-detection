@@ -1,0 +1,26 @@
+{
+  "upload_type": "software",
+  "title": "Code for: Repeat-factor sampling and copy-paste augmentation for detecting rare findings on photographed panoramic radiographs: a cross-validated evaluation",
+  "description": "Code, study plans, fold assignments, saved detections and analysis results for the article \"Repeat-factor sampling and copy-paste augmentation for detecting rare findings on photographed panoramic radiographs: a cross-validated evaluation\" (unpublished manuscript). Radiographs, annotations and trained weights are not included.",
+  "creators": [
+    {
+      "name": "Varghese, Jobin",
+      "affiliation": "Villa College",
+      "orcid": "0000-0001-6770-6014"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "panoramic radiography",
+    "object detection",
+    "class imbalance",
+    "repeat-factor sampling",
+    "copy-paste augmentation",
+    "data leakage",
+    "calibration",
+    "Eigen-CAM",
+    "negative results"
+  ],
+  "language": "eng"
+}

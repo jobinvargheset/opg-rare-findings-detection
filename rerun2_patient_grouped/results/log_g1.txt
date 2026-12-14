@@ -1,0 +1,46 @@
+21:02:43 [0.02h] worker 1/2 on device 0: 22 jobs
+21:02:47 [0.02h] A7_r0_f0: yolo26s.pt mode=rfs+cp train=153+53 rfs+149 cp, epochs=43, patience=9
+21:06:31 [0.08h] A7_r0_f0: mAP50 0.285 rare 0.030 D-ECE 0.073->0.049 (3.8 min)
+21:06:35 [0.08h] A7_r0_f1: yolo26s.pt mode=rfs+cp train=154+49 rfs+149 cp, epochs=44, patience=9
+21:10:45 [0.15h] A7_r0_f1: mAP50 0.311 rare 0.005 D-ECE 0.080->0.077 (4.2 min)
+21:10:49 [0.15h] A7_r0_f2: yolo26s.pt mode=rfs+cp train=156+53 rfs+150 cp, epochs=43, patience=9
+21:14:18 [0.21h] A7_r0_f2: mAP50 0.281 rare 0.062 D-ECE 0.048->0.041 (3.5 min)
+21:14:22 [0.21h] A7_r0_f3: yolo26s.pt mode=rfs+cp train=157+57 rfs+152 cp, epochs=43, patience=9
+21:18:02 [0.27h] A7_r0_f3: mAP50 0.332 rare 0.073 D-ECE 0.061->0.052 (3.7 min)
+21:18:07 [0.27h] A7_r0_f4: yolo26s.pt mode=rfs+cp train=160+51 rfs+153 cp, epochs=44, patience=9
+21:20:47 [0.32h] A7_r0_f4: mAP50 0.301 rare 0.125 D-ECE 0.058->0.053 (2.8 min)
+21:20:51 [0.32h] A7_r1_f0: yolo26s.pt mode=rfs+cp train=155+57 rfs+148 cp, epochs=43, patience=9
+21:25:14 [0.39h] A7_r1_f0: mAP50 0.323 rare 0.022 D-ECE 0.114->0.113 (4.4 min)
+21:25:18 [0.39h] A7_r1_f1: yolo26s.pt mode=rfs+cp train=156+61 rfs+152 cp, epochs=42, patience=8
+21:28:24 [0.45h] A7_r1_f1: mAP50 0.249 rare 0.020 D-ECE 0.103->0.110 (3.2 min)
+21:28:28 [0.45h] A7_r1_f2: yolo26s.pt mode=rfs+cp train=154+57 rfs+150 cp, epochs=43, patience=9
+21:32:32 [0.51h] A7_r1_f2: mAP50 0.338 rare 0.006 D-ECE 0.067->0.091 (4.1 min)
+21:32:37 [0.52h] A7_r1_f3: yolo26s.pt mode=rfs+cp train=155+54 rfs+150 cp, epochs=43, patience=9
+21:37:03 [0.59h] A7_r1_f3: mAP50 0.310 rare 0.080 D-ECE 0.092->0.081 (4.5 min)
+21:37:07 [0.59h] A7_r1_f4: yolo26s.pt mode=rfs+cp train=159+58 rfs+153 cp, epochs=43, patience=9
+21:40:56 [0.65h] A7_r1_f4: mAP50 0.319 rare 0.066 D-ECE 0.056->0.072 (3.9 min)
+21:40:56 [0.65h] A3_r0_f0: yolov8s.pt mode=none train=153+0 rfs+0 cp, epochs=100, patience=20
+21:44:17 [0.71h] A3_r0_f0: mAP50 0.274 rare 0.000 D-ECE 0.094->0.072 (3.3 min)
+21:44:17 [0.71h] A5_r0_f0: yolo26s.pt mode=rfs train=153+53 rfs+0 cp, epochs=74, patience=15
+21:48:16 [0.78h] A5_r0_f0: mAP50 0.264 rare 0.003 D-ECE 0.091->0.096 (4.0 min)
+21:48:16 [0.78h] A1_r0_f1: yolo26n.pt mode=none train=154+0 rfs+0 cp, epochs=100, patience=20
+21:51:00 [0.82h] A1_r0_f1: mAP50 0.285 rare 0.004 D-ECE 0.024->0.029 (2.7 min)
+21:51:00 [0.82h] A4_r0_f1: yolo11s.pt mode=none train=154+0 rfs+0 cp, epochs=100, patience=20
+21:53:18 [0.86h] A4_r0_f1: mAP50 0.321 rare 0.002 D-ECE 0.045->0.020 (2.3 min)
+21:53:22 [0.86h] A6_r0_f1: yolo26s.pt mode=cp train=154+0 rfs+149 cp, epochs=51, patience=10
+21:56:03 [0.91h] A6_r0_f1: mAP50 0.368 rare 0.015 D-ECE 0.034->0.036 (2.8 min)
+21:56:03 [0.91h] A3_r0_f2: yolov8s.pt mode=none train=156+0 rfs+0 cp, epochs=100, patience=20
+21:59:45 [0.97h] A3_r0_f2: mAP50 0.301 rare 0.084 D-ECE 0.107->0.099 (3.7 min)
+21:59:45 [0.97h] A5_r0_f2: yolo26s.pt mode=rfs train=156+53 rfs+0 cp, epochs=75, patience=15
+22:02:38 [1.02h] A5_r0_f2: mAP50 0.317 rare 0.133 D-ECE 0.043->0.020 (2.9 min)
+22:02:38 [1.02h] A1_r0_f3: yolo26n.pt mode=none train=157+0 rfs+0 cp, epochs=100, patience=20
+22:05:30 [1.06h] A1_r0_f3: mAP50 0.270 rare 0.060 D-ECE 0.026->0.037 (2.9 min)
+22:05:30 [1.06h] A4_r0_f3: yolo11s.pt mode=none train=157+0 rfs+0 cp, epochs=100, patience=20
+22:08:09 [1.11h] A4_r0_f3: mAP50 0.307 rare 0.039 D-ECE 0.096->0.044 (2.6 min)
+22:08:13 [1.11h] A6_r0_f3: yolo26s.pt mode=cp train=157+0 rfs+150 cp, epochs=51, patience=10
+22:12:27 [1.18h] A6_r0_f3: mAP50 0.296 rare 0.022 D-ECE 0.056->0.052 (4.3 min)
+22:12:27 [1.18h] A3_r0_f4: yolov8s.pt mode=none train=160+0 rfs+0 cp, epochs=100, patience=20
+22:14:53 [1.22h] A3_r0_f4: mAP50 0.219 rare 0.024 D-ECE 0.053->0.042 (2.4 min)
+22:14:53 [1.22h] A5_r0_f4: yolo26s.pt mode=rfs train=160+51 rfs+0 cp, epochs=76, patience=15
+22:17:33 [1.26h] A5_r0_f4: mAP50 0.279 rare 0.021 D-ECE 0.066->0.039 (2.7 min)
+22:17:33 [1.26h] worker 1 finished

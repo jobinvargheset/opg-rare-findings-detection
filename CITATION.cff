@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Code for: Repeat-factor sampling and copy-paste augmentation for detecting rare findings on photographed panoramic radiographs: a cross-validated evaluation"
+type: software
+license: MIT
+version: "1.0.0"
+authors:
+  - family-names: "Varghese"
+    given-names: "Jobin"
+    orcid: "https://orcid.org/0000-0001-6770-6014"
+    affiliation: "Villa College"
+repository-code: "https://github.com/jobinvargheset/opg-rare-findings-detection"
+keywords:
+  - "panoramic radiography"
+  - "object detection"
+  - "class imbalance"
+  - "repeat-factor sampling"
+  - "copy-paste augmentation"
+  - "data leakage"
+  - "calibration"
+  - "Eigen-CAM"
+  - "negative results"
+preferred-citation:
+  type: article
+  title: "Repeat-factor sampling and copy-paste augmentation for detecting rare findings on photographed panoramic radiographs: a cross-validated evaluation"
+  authors:
+    - family-names: "Varghese"
+      given-names: "Jobin"
+      orcid: "https://orcid.org/0000-0001-6770-6014"
+  status: unpublished
