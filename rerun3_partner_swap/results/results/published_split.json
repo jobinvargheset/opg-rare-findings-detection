@@ -1,0 +1,8 @@
+{
+ "aug": "/kaggle/input/datasets/nirmalgaud/dental-opg-x-ray-dataset-updated/Dental OPG XRAY Dataset/Dental OPG (Object Detection)/Augmented Dataset",
+ "n": {
+  "train": 558,
+  "valid": 23,
+  "test": 23
+ }
+}

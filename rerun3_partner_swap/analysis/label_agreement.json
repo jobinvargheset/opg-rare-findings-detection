@@ -1,0 +1,461 @@
+[
+ {
+  "a": "65",
+  "b": "82",
+  "inliers": 489,
+  "mirrored": false,
+  "scale": [
+   0.958,
+   0.957
+  ],
+  "same": [
+   "healthy",
+   "healthy"
+  ],
+  "diff": [
+   [
+    "caries",
+    "impacted"
+   ],
+   [
+    "caries",
+    "impacted"
+   ]
+  ],
+  "only_a": [
+   "healthy"
+  ],
+  "only_b": [
+   "healthy"
+  ],
+  "outside": [
+   [],
+   []
+  ],
+  "ious": [
+   0.77,
+   0.83,
+   0.82,
+   0.77
+  ]
+ },
+ {
+  "a": "65",
+  "b": "128",
+  "inliers": 687,
+  "mirrored": false,
+  "scale": [
+   0.993,
+   0.992
+  ],
+  "same": [
+   "healthy",
+   "healthy"
+  ],
+  "diff": [
+   [
+    "caries",
+    "impacted"
+   ],
+   [
+    "caries",
+    "impacted"
+   ]
+  ],
+  "only_a": [
+   "healthy"
+  ],
+  "only_b": [
+   "healthy",
+   "healthy"
+  ],
+  "outside": [
+   [],
+   []
+  ],
+  "ious": [
+   0.72,
+   0.79,
+   0.89,
+   0.73
+  ]
+ },
+ {
+  "a": "82",
+  "b": "128",
+  "inliers": 484,
+  "mirrored": false,
+  "scale": [
+   1.037,
+   1.036
+  ],
+  "same": [
+   "healthy",
+   "healthy",
+   "impacted",
+   "impacted"
+  ],
+  "diff": [],
+  "only_a": [
+   "healthy"
+  ],
+  "only_b": [
+   "healthy",
+   "healthy"
+  ],
+  "outside": [
+   [],
+   []
+  ],
+  "ious": [
+   0.61,
+   0.84,
+   0.89,
+   0.87
+  ]
+ },
+ {
+  "a": "67",
+  "b": "130",
+  "inliers": 719,
+  "mirrored": false,
+  "scale": [
+   1.015,
+   1.016
+  ],
+  "same": [],
+  "diff": [],
+  "only_a": [
+   "healthy",
+   "healthy",
+   "healthy"
+  ],
+  "only_b": [
+   "healthy",
+   "healthy"
+  ],
+  "outside": [
+   [],
+   []
+  ],
+  "ious": []
+ },
+ {
+  "a": "86",
+  "b": "102",
+  "inliers": 681,
+  "mirrored": false,
+  "scale": [
+   0.996,
+   0.996
+  ],
+  "same": [
+   "impacted",
+   "impacted",
+   "impacted"
+  ],
+  "diff": [],
+  "only_a": [
+   "healthy",
+   "healthy"
+  ],
+  "only_b": [
+   "healthy",
+   "healthy"
+  ],
+  "outside": [
+   [],
+   []
+  ],
+  "ious": [
+   0.83,
+   0.68,
+   0.59
+  ]
+ },
+ {
+  "a": "70",
+  "b": "87",
+  "inliers": 783,
+  "mirrored": false,
+  "scale": [
+   0.961,
+   0.962
+  ],
+  "same": [
+   "infection",
+   "infection",
+   "healthy"
+  ],
+  "diff": [],
+  "only_a": [
+   "healthy"
+  ],
+  "only_b": [
+   "healthy"
+  ],
+  "outside": [
+   [],
+   []
+  ],
+  "ious": [
+   0.78,
+   0.81,
+   0.76
+  ]
+ },
+ {
+  "a": "68",
+  "b": "85",
+  "inliers": 605,
+  "mirrored": false,
+  "scale": [
+   0.955,
+   0.956
+  ],
+  "same": [
+   "impacted",
+   "impacted",
+   "impacted",
+   "impacted",
+   "infection",
+   "crown/root"
+  ],
+  "diff": [],
+  "only_a": [
+   "healthy",
+   "healthy",
+   "healthy"
+  ],
+  "only_b": [
+   "healthy",
+   "healthy"
+  ],
+  "outside": [
+   [],
+   []
+  ],
+  "ious": [
+   0.86,
+   0.7,
+   0.85,
+   0.96,
+   0.89,
+   0.96
+  ]
+ },
+ {
+  "a": "73",
+  "b": "94",
+  "inliers": 536,
+  "mirrored": false,
+  "scale": [
+   0.964,
+   0.964
+  ],
+  "same": [
+   "crown/root",
+   "crown/root",
+   "fractured"
+  ],
+  "diff": [],
+  "only_a": [],
+  "only_b": [],
+  "outside": [
+   [],
+   []
+  ],
+  "ious": [
+   0.82,
+   0.86,
+   0.66
+  ]
+ },
+ {
+  "a": "79",
+  "b": "134",
+  "inliers": 399,
+  "mirrored": false,
+  "scale": [
+   0.995,
+   0.997
+  ],
+  "same": [],
+  "diff": [],
+  "only_a": [
+   "caries",
+   "healthy",
+   "healthy"
+  ],
+  "only_b": [
+   "healthy",
+   "healthy"
+  ],
+  "outside": [
+   [],
+   []
+  ],
+  "ious": []
+ },
+ {
+  "a": "139",
+  "b": "229",
+  "inliers": 530,
+  "mirrored": false,
+  "scale": [
+   0.991,
+   0.991
+  ],
+  "same": [
+   "crown/root",
+   "crown/root",
+   "crown/root",
+   "crown/root"
+  ],
+  "diff": [],
+  "only_a": [
+   "healthy",
+   "caries",
+   "healthy"
+  ],
+  "only_b": [
+   "healthy",
+   "caries",
+   "infection",
+   "healthy"
+  ],
+  "outside": [
+   [],
+   []
+  ],
+  "ious": [
+   0.68,
+   0.78,
+   0.76,
+   0.76
+  ]
+ },
+ {
+  "a": "80",
+  "b": "97",
+  "inliers": 298,
+  "mirrored": false,
+  "scale": [
+   0.904,
+   0.906
+  ],
+  "same": [],
+  "diff": [],
+  "only_a": [
+   "healthy",
+   "healthy",
+   "caries"
+  ],
+  "only_b": [
+   "healthy",
+   "healthy",
+   "healthy",
+   "healthy"
+  ],
+  "outside": [
+   [],
+   []
+  ],
+  "ious": []
+ },
+ {
+  "a": "71",
+  "b": "90",
+  "inliers": 521,
+  "mirrored": false,
+  "scale": [
+   0.948,
+   0.946
+  ],
+  "same": [
+   "healthy",
+   "caries"
+  ],
+  "diff": [],
+  "only_a": [
+   "fractured",
+   "healthy"
+  ],
+  "only_b": [
+   "healthy"
+  ],
+  "outside": [
+   [],
+   []
+  ],
+  "ious": [
+   0.75,
+   0.93
+  ]
+ },
+ {
+  "a": "72",
+  "b": "91",
+  "inliers": 423,
+  "mirrored": false,
+  "scale": [
+   0.902,
+   0.903
+  ],
+  "same": [
+   "caries",
+   "healthy"
+  ],
+  "diff": [
+   [
+    "caries",
+    "healthy"
+   ]
+  ],
+  "only_a": [
+   "healthy"
+  ],
+  "only_b": [
+   "healthy",
+   "crown/root"
+  ],
+  "outside": [
+   [],
+   []
+  ],
+  "ious": [
+   0.78,
+   0.81,
+   0.72
+  ]
+ },
+ {
+  "a": "44",
+  "b": "185",
+  "inliers": 774,
+  "mirrored": false,
+  "scale": [
+   0.99,
+   0.99
+  ],
+  "same": [
+   "healthy"
+  ],
+  "diff": [],
+  "only_a": [
+   "healthy"
+  ],
+  "only_b": [
+   "healthy",
+   "healthy",
+   "healthy"
+  ],
+  "outside": [
+   [],
+   []
+  ],
+  "ious": [
+   0.77
+  ]
+ }
+]

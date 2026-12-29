@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article below."
-title: "Code for: Repeat-factor sampling and copy-paste augmentation for detecting rare findings on photographed panoramic radiographs: a cross-validated evaluation"
+title: "Code for: Data leakage can mislead deep learning studies on a public panoramic radiograph dataset"
 type: software
 license: MIT
-version: "1.0.0"
-doi: "10.5281/zenodo.25212718"
+version: "1.1.0"
+doi: "10.5281/zenodo.25212717"
 authors:
   - family-names: "Varghese"
     given-names: "Jobin"
@@ -20,10 +20,11 @@ keywords:
   - "data leakage"
   - "calibration"
   - "Eigen-CAM"
-  - "negative results"
+  - "duplicate images"
+  - "label agreement"
 preferred-citation:
   type: article
-  title: "Repeat-factor sampling and copy-paste augmentation for detecting rare findings on photographed panoramic radiographs: a cross-validated evaluation"
+  title: "Data leakage can mislead deep learning studies on a public panoramic radiograph dataset"
   authors:
     - family-names: "Varghese"
       given-names: "Jobin"

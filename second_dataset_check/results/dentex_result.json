@@ -1,0 +1,1553 @@
+{
+ "labels": [
+  {
+   "a": "train_245.png",
+   "b": "train_87.png",
+   "inliers": 23,
+   "boxes_a": 0,
+   "boxes_b": 2,
+   "same": [],
+   "differ": [],
+   "only_a": [],
+   "only_b": [
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_220.png",
+   "b": "train_417.png",
+   "inliers": 19,
+   "boxes_a": 7,
+   "boxes_b": 5,
+   "same": [
+    "Caries",
+    "Caries",
+    "Impacted"
+   ],
+   "differ": [],
+   "only_a": [
+    "Impacted",
+    "Impacted",
+    "Impacted",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_134.png",
+   "b": "train_165.png",
+   "inliers": 16,
+   "boxes_a": 2,
+   "boxes_b": 2,
+   "same": [],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Impacted"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_288.png",
+   "b": "train_552.png",
+   "inliers": 25,
+   "boxes_a": 3,
+   "boxes_b": 3,
+   "same": [
+    "Caries"
+   ],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_49.png",
+   "b": "train_79.png",
+   "inliers": 14,
+   "boxes_a": 8,
+   "boxes_b": 8,
+   "same": [
+    "Caries",
+    "Caries"
+   ],
+   "differ": [
+    [
+     "Caries",
+     "Impacted"
+    ]
+   ],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Impacted"
+   ],
+   "only_b": [
+    "Impacted",
+    "Impacted",
+    "Caries",
+    "Caries",
+    "Impacted"
+   ]
+  },
+  {
+   "a": "train_295.png",
+   "b": "train_632.png",
+   "inliers": 9,
+   "boxes_a": 5,
+   "boxes_b": 8,
+   "same": [
+    "Impacted",
+    "Impacted",
+    "Caries"
+   ],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Impacted",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Impacted"
+   ]
+  },
+  {
+   "a": "train_345.png",
+   "b": "train_580.png",
+   "inliers": 12,
+   "boxes_a": 6,
+   "boxes_b": 9,
+   "same": [
+    "Impacted",
+    "Impacted",
+    "Caries"
+   ],
+   "differ": [
+    [
+     "Impacted",
+     "Caries"
+    ]
+   ],
+   "only_a": [
+    "Impacted",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries",
+    "Impacted",
+    "Impacted",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_140.png",
+   "b": "train_602.png",
+   "inliers": 25,
+   "boxes_a": 8,
+   "boxes_b": 3,
+   "same": [
+    "Caries",
+    "Caries"
+   ],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_321.png",
+   "b": "train_79.png",
+   "inliers": 13,
+   "boxes_a": 9,
+   "boxes_b": 8,
+   "same": [
+    "Impacted",
+    "Impacted",
+    "Impacted",
+    "Impacted",
+    "Caries",
+    "Caries"
+   ],
+   "differ": [],
+   "only_a": [
+    "Deep Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_22.png",
+   "b": "train_446.png",
+   "inliers": 23,
+   "boxes_a": 2,
+   "boxes_b": 7,
+   "same": [
+    "Caries",
+    "Impacted"
+   ],
+   "differ": [],
+   "only_a": [],
+   "only_b": [
+    "Impacted",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_487.png",
+   "b": "train_693.png",
+   "inliers": 11,
+   "boxes_a": 8,
+   "boxes_b": 11,
+   "same": [
+    "Impacted",
+    "Impacted",
+    "Impacted",
+    "Caries",
+    "Caries",
+    "Impacted"
+   ],
+   "differ": [
+    [
+     "Deep Caries",
+     "Caries"
+    ]
+   ],
+   "only_a": [
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Periapical Lesion",
+    "Periapical Lesion",
+    "Periapical Lesion"
+   ]
+  },
+  {
+   "a": "train_132.png",
+   "b": "train_30.png",
+   "inliers": 11,
+   "boxes_a": 6,
+   "boxes_b": 5,
+   "same": [],
+   "differ": [
+    [
+     "Impacted",
+     "Deep Caries"
+    ],
+    [
+     "Impacted",
+     "Deep Caries"
+    ]
+   ],
+   "only_a": [
+    "Impacted",
+    "Impacted",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Impacted",
+    "Impacted",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_127.png",
+   "b": "train_4.png",
+   "inliers": 21,
+   "boxes_a": 5,
+   "boxes_b": 2,
+   "same": [],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Deep Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_457.png",
+   "b": "train_544.png",
+   "inliers": 13,
+   "boxes_a": 2,
+   "boxes_b": 2,
+   "same": [],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_148.png",
+   "b": "train_529.png",
+   "inliers": 25,
+   "boxes_a": 10,
+   "boxes_b": 6,
+   "same": [
+    "Caries"
+   ],
+   "differ": [
+    [
+     "Impacted",
+     "Deep Caries"
+    ],
+    [
+     "Caries",
+     "Deep Caries"
+    ]
+   ],
+   "only_a": [
+    "Impacted",
+    "Deep Caries",
+    "Impacted",
+    "Impacted",
+    "Deep Caries",
+    "Deep Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries",
+    "Periapical Lesion"
+   ]
+  },
+  {
+   "a": "train_170.png",
+   "b": "train_82.png",
+   "inliers": 24,
+   "boxes_a": 6,
+   "boxes_b": 8,
+   "same": [
+    "Caries",
+    "Impacted"
+   ],
+   "differ": [],
+   "only_a": [
+    "Impacted",
+    "Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Impacted",
+    "Deep Caries",
+    "Caries",
+    "Impacted",
+    "Caries",
+    "Periapical Lesion"
+   ]
+  },
+  {
+   "a": "train_214.png",
+   "b": "train_234.png",
+   "inliers": 22,
+   "boxes_a": 5,
+   "boxes_b": 7,
+   "same": [],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Deep Caries",
+    "Caries",
+    "Deep Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries",
+    "Caries",
+    "Deep Caries",
+    "Caries",
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_580.png",
+   "b": "train_632.png",
+   "inliers": 13,
+   "boxes_a": 9,
+   "boxes_b": 8,
+   "same": [
+    "Caries",
+    "Impacted",
+    "Impacted",
+    "Impacted",
+    "Impacted"
+   ],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_121.png",
+   "b": "train_129.png",
+   "inliers": 23,
+   "boxes_a": 7,
+   "boxes_b": 0,
+   "same": [],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Deep Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": []
+  },
+  {
+   "a": "train_203.png",
+   "b": "train_693.png",
+   "inliers": 9,
+   "boxes_a": 1,
+   "boxes_b": 11,
+   "same": [
+    "Caries"
+   ],
+   "differ": [],
+   "only_a": [],
+   "only_b": [
+    "Impacted",
+    "Impacted",
+    "Impacted",
+    "Impacted",
+    "Caries",
+    "Caries",
+    "Periapical Lesion",
+    "Periapical Lesion",
+    "Periapical Lesion",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_580.png",
+   "b": "train_693.png",
+   "inliers": 10,
+   "boxes_a": 9,
+   "boxes_b": 11,
+   "same": [
+    "Impacted",
+    "Impacted",
+    "Impacted",
+    "Impacted",
+    "Caries"
+   ],
+   "differ": [
+    [
+     "Caries",
+     "Periapical Lesion"
+    ]
+   ],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries",
+    "Periapical Lesion",
+    "Periapical Lesion",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_220.png",
+   "b": "train_513.png",
+   "inliers": 11,
+   "boxes_a": 7,
+   "boxes_b": 5,
+   "same": [],
+   "differ": [
+    [
+     "Impacted",
+     "Caries"
+    ],
+    [
+     "Impacted",
+     "Deep Caries"
+    ],
+    [
+     "Impacted",
+     "Caries"
+    ]
+   ],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Impacted",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_203.png",
+   "b": "train_690.png",
+   "inliers": 8,
+   "boxes_a": 1,
+   "boxes_b": 2,
+   "same": [],
+   "differ": [],
+   "only_a": [
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_288.png",
+   "b": "train_41.png",
+   "inliers": 9,
+   "boxes_a": 3,
+   "boxes_b": 9,
+   "same": [],
+   "differ": [
+    [
+     "Caries",
+     "Deep Caries"
+    ],
+    [
+     "Caries",
+     "Deep Caries"
+    ]
+   ],
+   "only_a": [
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Deep Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Periapical Lesion"
+   ]
+  },
+  {
+   "a": "train_132.png",
+   "b": "train_581.png",
+   "inliers": 10,
+   "boxes_a": 6,
+   "boxes_b": 6,
+   "same": [
+    "Impacted"
+   ],
+   "differ": [
+    [
+     "Impacted",
+     "Caries"
+    ],
+    [
+     "Caries",
+     "Periapical Lesion"
+    ]
+   ],
+   "only_a": [
+    "Impacted",
+    "Impacted",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries",
+    "Deep Caries"
+   ]
+  },
+  {
+   "a": "train_134.png",
+   "b": "train_540.png",
+   "inliers": 11,
+   "boxes_a": 2,
+   "boxes_b": 7,
+   "same": [
+    "Impacted"
+   ],
+   "differ": [],
+   "only_a": [
+    "Caries"
+   ],
+   "only_b": [
+    "Impacted",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_321.png",
+   "b": "train_49.png",
+   "inliers": 14,
+   "boxes_a": 9,
+   "boxes_b": 8,
+   "same": [
+    "Impacted",
+    "Caries",
+    "Caries"
+   ],
+   "differ": [
+    [
+     "Deep Caries",
+     "Caries"
+    ]
+   ],
+   "only_a": [
+    "Impacted",
+    "Impacted",
+    "Impacted",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_251.png",
+   "b": "train_288.png",
+   "inliers": 22,
+   "boxes_a": 7,
+   "boxes_b": 3,
+   "same": [
+    "Caries"
+   ],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_211.png",
+   "b": "train_598.png",
+   "inliers": 9,
+   "boxes_a": 2,
+   "boxes_b": 3,
+   "same": [],
+   "differ": [
+    [
+     "Impacted",
+     "Caries"
+    ]
+   ],
+   "only_a": [
+    "Caries"
+   ],
+   "only_b": [
+    "Impacted",
+    "Impacted"
+   ]
+  },
+  {
+   "a": "train_106.png",
+   "b": "train_469.png",
+   "inliers": 8,
+   "boxes_a": 1,
+   "boxes_b": 1,
+   "same": [],
+   "differ": [
+    [
+     "Caries",
+     "Periapical Lesion"
+    ]
+   ],
+   "only_a": [],
+   "only_b": []
+  },
+  {
+   "a": "train_134.png",
+   "b": "train_693.png",
+   "inliers": 8,
+   "boxes_a": 2,
+   "boxes_b": 11,
+   "same": [],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Impacted"
+   ],
+   "only_b": [
+    "Impacted",
+    "Impacted",
+    "Impacted",
+    "Impacted",
+    "Caries",
+    "Caries",
+    "Periapical Lesion",
+    "Periapical Lesion",
+    "Periapical Lesion",
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_424.png",
+   "b": "train_603.png",
+   "inliers": 6,
+   "boxes_a": 2,
+   "boxes_b": 3,
+   "same": [],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Deep Caries",
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_48.png",
+   "b": "train_500.png",
+   "inliers": 10,
+   "boxes_a": 4,
+   "boxes_b": 1,
+   "same": [],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Deep Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Impacted"
+   ]
+  },
+  {
+   "a": "train_134.png",
+   "b": "train_187.png",
+   "inliers": 14,
+   "boxes_a": 2,
+   "boxes_b": 11,
+   "same": [
+    "Impacted"
+   ],
+   "differ": [
+    [
+     "Caries",
+     "Deep Caries"
+    ]
+   ],
+   "only_a": [],
+   "only_b": [
+    "Impacted",
+    "Impacted",
+    "Impacted",
+    "Deep Caries",
+    "Caries",
+    "Caries",
+    "Deep Caries",
+    "Periapical Lesion",
+    "Deep Caries"
+   ]
+  },
+  {
+   "a": "train_140.png",
+   "b": "train_362.png",
+   "inliers": 18,
+   "boxes_a": 8,
+   "boxes_b": 10,
+   "same": [],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Impacted",
+    "Impacted",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Deep Caries",
+    "Impacted",
+    "Impacted",
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_132.png",
+   "b": "train_90.png",
+   "inliers": 9,
+   "boxes_a": 6,
+   "boxes_b": 6,
+   "same": [
+    "Impacted",
+    "Impacted",
+    "Impacted",
+    "Impacted"
+   ],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_277.png",
+   "b": "train_288.png",
+   "inliers": 23,
+   "boxes_a": 5,
+   "boxes_b": 3,
+   "same": [],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Impacted"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_321.png",
+   "b": "train_511.png",
+   "inliers": 26,
+   "boxes_a": 9,
+   "boxes_b": 4,
+   "same": [
+    "Caries",
+    "Caries"
+   ],
+   "differ": [
+    [
+     "Impacted",
+     "Caries"
+    ]
+   ],
+   "only_a": [
+    "Impacted",
+    "Impacted",
+    "Impacted",
+    "Deep Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_233.png",
+   "b": "train_630.png",
+   "inliers": 6,
+   "boxes_a": 2,
+   "boxes_b": 3,
+   "same": [
+    "Deep Caries"
+   ],
+   "differ": [],
+   "only_a": [
+    "Periapical Lesion"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_282.png",
+   "b": "train_693.png",
+   "inliers": 8,
+   "boxes_a": 10,
+   "boxes_b": 11,
+   "same": [
+    "Caries",
+    "Impacted",
+    "Impacted",
+    "Impacted",
+    "Caries"
+   ],
+   "differ": [
+    [
+     "Impacted",
+     "Caries"
+    ]
+   ],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Impacted",
+    "Caries",
+    "Periapical Lesion",
+    "Periapical Lesion",
+    "Periapical Lesion"
+   ]
+  },
+  {
+   "a": "train_45.png",
+   "b": "train_639.png",
+   "inliers": 10,
+   "boxes_a": 1,
+   "boxes_b": 10,
+   "same": [],
+   "differ": [],
+   "only_a": [
+    "Deep Caries"
+   ],
+   "only_b": [
+    "Deep Caries",
+    "Deep Caries",
+    "Caries",
+    "Caries",
+    "Deep Caries",
+    "Periapical Lesion",
+    "Caries",
+    "Deep Caries",
+    "Caries",
+    "Deep Caries"
+   ]
+  },
+  {
+   "a": "train_121.png",
+   "b": "train_675.png",
+   "inliers": 22,
+   "boxes_a": 7,
+   "boxes_b": 2,
+   "same": [],
+   "differ": [
+    [
+     "Deep Caries",
+     "Caries"
+    ]
+   ],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_333.png",
+   "b": "train_571.png",
+   "inliers": 8,
+   "boxes_a": 4,
+   "boxes_b": 0,
+   "same": [],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": []
+  },
+  {
+   "a": "train_176.png",
+   "b": "train_453.png",
+   "inliers": 17,
+   "boxes_a": 7,
+   "boxes_b": 1,
+   "same": [],
+   "differ": [],
+   "only_a": [
+    "Deep Caries",
+    "Deep Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_148.png",
+   "b": "train_34.png",
+   "inliers": 22,
+   "boxes_a": 10,
+   "boxes_b": 12,
+   "same": [
+    "Caries",
+    "Impacted"
+   ],
+   "differ": [
+    [
+     "Impacted",
+     "Periapical Lesion"
+    ],
+    [
+     "Deep Caries",
+     "Caries"
+    ],
+    [
+     "Impacted",
+     "Caries"
+    ]
+   ],
+   "only_a": [
+    "Impacted",
+    "Deep Caries",
+    "Deep Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_22.png",
+   "b": "train_511.png",
+   "inliers": 17,
+   "boxes_a": 2,
+   "boxes_b": 4,
+   "same": [
+    "Caries"
+   ],
+   "differ": [
+    [
+     "Impacted",
+     "Caries"
+    ]
+   ],
+   "only_a": [],
+   "only_b": [
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_34.png",
+   "b": "train_492.png",
+   "inliers": 20,
+   "boxes_a": 12,
+   "boxes_b": 5,
+   "same": [
+    "Impacted",
+    "Caries",
+    "Caries"
+   ],
+   "differ": [
+    [
+     "Caries",
+     "Impacted"
+    ]
+   ],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Caries",
+    "Periapical Lesion",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Impacted"
+   ]
+  },
+  {
+   "a": "train_333.png",
+   "b": "train_511.png",
+   "inliers": 9,
+   "boxes_a": 4,
+   "boxes_b": 4,
+   "same": [
+    "Caries",
+    "Caries",
+    "Caries"
+   ],
+   "differ": [],
+   "only_a": [
+    "Caries"
+   ],
+   "only_b": [
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_492.png",
+   "b": "train_529.png",
+   "inliers": 17,
+   "boxes_a": 5,
+   "boxes_b": 6,
+   "same": [
+    "Caries"
+   ],
+   "differ": [],
+   "only_a": [
+    "Impacted",
+    "Impacted",
+    "Impacted",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Deep Caries",
+    "Deep Caries",
+    "Caries",
+    "Periapical Lesion"
+   ]
+  },
+  {
+   "a": "train_207.png",
+   "b": "train_664.png",
+   "inliers": 6,
+   "boxes_a": 4,
+   "boxes_b": 3,
+   "same": [
+    "Caries",
+    "Caries"
+   ],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_506.png",
+   "b": "train_632.png",
+   "inliers": 10,
+   "boxes_a": 3,
+   "boxes_b": 8,
+   "same": [],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Impacted",
+    "Caries",
+    "Impacted",
+    "Impacted",
+    "Caries",
+    "Caries",
+    "Impacted"
+   ]
+  },
+  {
+   "a": "train_126.png",
+   "b": "train_456.png",
+   "inliers": 7,
+   "boxes_a": 3,
+   "boxes_b": 6,
+   "same": [
+    "Caries"
+   ],
+   "differ": [
+    [
+     "Caries",
+     "Deep Caries"
+    ]
+   ],
+   "only_a": [
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Deep Caries",
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_127.png",
+   "b": "train_371.png",
+   "inliers": 11,
+   "boxes_a": 5,
+   "boxes_b": 4,
+   "same": [
+    "Caries",
+    "Caries"
+   ],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Deep Caries"
+   ]
+  },
+  {
+   "a": "train_30.png",
+   "b": "train_566.png",
+   "inliers": 9,
+   "boxes_a": 5,
+   "boxes_b": 8,
+   "same": [
+    "Impacted",
+    "Impacted",
+    "Caries"
+   ],
+   "differ": [
+    [
+     "Deep Caries",
+     "Impacted"
+    ]
+   ],
+   "only_a": [
+    "Deep Caries"
+   ],
+   "only_b": [
+    "Impacted",
+    "Caries",
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_379.png",
+   "b": "train_515.png",
+   "inliers": 12,
+   "boxes_a": 5,
+   "boxes_b": 4,
+   "same": [
+    "Caries"
+   ],
+   "differ": [
+    [
+     "Caries",
+     "Deep Caries"
+    ]
+   ],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Deep Caries"
+   ]
+  },
+  {
+   "a": "train_42.png",
+   "b": "train_536.png",
+   "inliers": 9,
+   "boxes_a": 8,
+   "boxes_b": 9,
+   "same": [
+    "Caries",
+    "Caries"
+   ],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Impacted",
+    "Caries",
+    "Impacted",
+    "Impacted",
+    "Impacted",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_547.png",
+   "b": "train_571.png",
+   "inliers": 12,
+   "boxes_a": 2,
+   "boxes_b": 0,
+   "same": [],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries"
+   ],
+   "only_b": []
+  },
+  {
+   "a": "train_179.png",
+   "b": "train_485.png",
+   "inliers": 15,
+   "boxes_a": 8,
+   "boxes_b": 5,
+   "same": [
+    "Caries",
+    "Caries"
+   ],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Impacted",
+    "Caries",
+    "Impacted",
+    "Impacted",
+    "Impacted"
+   ],
+   "only_b": [
+    "Caries",
+    "Deep Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_642.png",
+   "b": "train_654.png",
+   "inliers": 7,
+   "boxes_a": 3,
+   "boxes_b": 7,
+   "same": [
+    "Caries"
+   ],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries"
+   ],
+   "only_b": [
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries",
+    "Caries"
+   ]
+  },
+  {
+   "a": "train_101.png",
+   "b": "train_66.png",
+   "inliers": 7,
+   "boxes_a": 5,
+   "boxes_b": 3,
+   "same": [],
+   "differ": [],
+   "only_a": [
+    "Caries",
+    "Caries",
+    "Caries",
+    "Deep Caries",
+    "Deep Caries"
+   ],
+   "only_b": [
+    "Periapical Lesion",
+    "Deep Caries",
+    "Caries"
+   ]
+  }
+ ],
+ "control": [
+  300,
+  250,
+  297,
+  306,
+  237,
+  211,
+  240,
+  217,
+  223,
+  261,
+  261,
+  301,
+  286,
+  223,
+  253,
+  245,
+  280,
+  280,
+  244,
+  259,
+  282,
+  221,
+  270,
+  244,
+  274,
+  279,
+  263,
+  279,
+  270,
+  216,
+  297,
+  261,
+  207,
+  297,
+  289,
+  216,
+  260,
+  232,
+  238,
+  321,
+  260,
+  264,
+  190,
+  291,
+  257,
+  242,
+  251,
+  212,
+  233,
+  282,
+  245,
+  266,
+  240,
+  257,
+  261,
+  241,
+  304,
+  275,
+  268,
+  226,
+  216,
+  218,
+  280,
+  230,
+  308,
+  240,
+  287,
+  299,
+  233,
+  253,
+  232,
+  248,
+  272,
+  275,
+  256,
+  222,
+  208,
+  246,
+  269,
+  219,
+  303,
+  283,
+  279,
+  253,
+  250,
+  244,
+  254,
+  254,
+  209,
+  243,
+  237,
+  230,
+  266,
+  243,
+  286,
+  232,
+  276,
+  240,
+  216,
+  246
+ ],
+ "n": 705
+}

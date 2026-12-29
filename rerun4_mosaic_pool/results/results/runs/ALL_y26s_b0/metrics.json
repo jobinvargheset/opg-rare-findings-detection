@@ -1,0 +1,27 @@
+{
+ "job": "ALL_y26s_b0",
+ "epochs": 100,
+ "best": {
+  "map50": 0.9125739368093495,
+  "map50_95": 0.6759000873718978,
+  "ap50_by_class": {
+   "Caries": 0.7534522462040757,
+   "Infection": 1.0,
+   "Impacted teeth": 1.0,
+   "BDC-BDR": 1.0,
+   "Healthy Teeth": 0.8094174378426718
+  }
+ },
+ "last": {
+  "map50": 0.9194157831565211,
+  "map50_95": 0.6763357461666973,
+  "ap50_by_class": {
+   "Caries": 0.7881817526121773,
+   "Infection": 1.0,
+   "Impacted teeth": 1.0,
+   "BDC-BDR": 1.0,
+   "Healthy Teeth": 0.8088971631704276
+  }
+ },
+ "seconds": 980.8197333812714
+}

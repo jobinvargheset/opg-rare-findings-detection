@@ -1,0 +1,4 @@
+# Keep bytes as they are, so that the recorded fingerprints stay valid
+rerun3_partner_swap/** -text
+rerun4_mosaic_pool/** -text
+second_dataset_check/** -text

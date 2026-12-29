@@ -1,0 +1,4 @@
+"""Pick the figure example by rule: draw 0, direction 0, patient 70/87 (both images carry infection)."""
+import os,sys,glob,json,tempfile; os.environ["XCD_OUT"]=tempfile.mkdtemp(); os.environ["XCD_WORK"]=tempfile.mkdtemp(); H=os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0,os.path.join(H,"..")); import xcd_base as B,partner_swap as S
+D=os.path.join(H,"..","..","dataset","unpacked","Dental OPG XRAY Dataset","Dental OPG (Object Detection)","Original Dataset"); L={os.path.basename(p)[:-4]:B.read_label(p[:-4]+".txt") for p in glob.glob(D+"/*.jpg")}; L.pop("178"); d=S.make_draw(L,sum(S.counts(l) for l in L.values()),0,0); i=d["index"].index("70")
+json.dump({k:d[k][i] for k in("index","partner","unrelated")},open(os.path.join(H,"example_draw.json"),"w")); print({k:d[k][i] for k in("index","partner","unrelated")})

@@ -1,0 +1,26 @@
+{
+ "0.3": {
+  "all": {
+   "same": 26,
+   "diff": 3,
+   "one": 48
+  },
+  "findings": {
+   "same": 20,
+   "diff": 3,
+   "one": 7
+  }
+ },
+ "0.5": {
+  "all": {
+   "same": 26,
+   "diff": 3,
+   "one": 48
+  },
+  "findings": {
+   "same": 20,
+   "diff": 3,
+   "one": 7
+  }
+ }
+}

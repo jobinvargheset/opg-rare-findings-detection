@@ -1,7 +1,7 @@
 {
   "upload_type": "software",
-  "title": "Code for: Repeat-factor sampling and copy-paste augmentation for detecting rare findings on photographed panoramic radiographs: a cross-validated evaluation",
-  "description": "Code, study plans, fold assignments, saved detections and analysis results for the article \"Repeat-factor sampling and copy-paste augmentation for detecting rare findings on photographed panoramic radiographs: a cross-validated evaluation\" (unpublished manuscript). Radiographs, annotations and trained weights are not included.",
+  "title": "Code for: Data leakage can mislead deep learning studies on a public panoramic radiograph dataset",
+  "description": "Code, study plans, fold assignments, saved detections and analysis results for the article \"Data leakage can mislead deep learning studies on a public panoramic radiograph dataset\" (unpublished manuscript). Radiographs, annotations and trained weights are not included.",
   "creators": [
     {
       "name": "Varghese, Jobin",
@@ -20,7 +20,8 @@
     "data leakage",
     "calibration",
     "Eigen-CAM",
-    "negative results"
+    "duplicate images",
+    "label agreement"
   ],
   "language": "eng"
 }

@@ -1,0 +1,8 @@
+16:43:40 [0.08h] data folder: /kaggle/input/datasets/nirmalgaud/dental-opg-x-ray-dataset-updated/Dental OPG XRAY Dataset/Dental OPG (Object Detection)/Original Dataset
+16:43:44 [0.08h] images: 230 | instances per class: {'Caries': 194, 'Infection': 37, 'Impacted teeth': 196, 'Fractured Teeth': 14, 'BDC-BDR': 97, 'Healthy Teeth': 651} | rare: ['Fractured Teeth', 'Infection']
+16:43:49 [0.09h] ALL 0 {'files': 552, 'boxes_per_mosaic': 11.73913043478261, 'mosaics_with_test_image': 109, 'test_images_present': 23, 'n_copied': 93}
+16:43:51 [0.09h] TRAIN 0 {'files': 552, 'boxes_per_mosaic': 11.888586956521738, 'mosaics_with_test_image': 0, 'test_images_present': 0, 'n_copied': 0}
+16:43:52 [0.09h] ALL 1 {'files': 552, 'boxes_per_mosaic': 11.64945652173913, 'mosaics_with_test_image': 97, 'test_images_present': 23, 'n_copied': 94}
+16:43:54 [0.09h] TRAIN 1 {'files': 552, 'boxes_per_mosaic': 11.763586956521738, 'mosaics_with_test_image': 0, 'test_images_present': 0, 'n_copied': 0}
+16:43:56 [0.09h] ALL 2 {'files': 552, 'boxes_per_mosaic': 11.6875, 'mosaics_with_test_image': 108, 'test_images_present': 23, 'n_copied': 94}
+16:43:58 [0.09h] TRAIN 2 {'files': 552, 'boxes_per_mosaic': 11.910326086956522, 'mosaics_with_test_image': 0, 'test_images_present': 0, 'n_copied': 0}
